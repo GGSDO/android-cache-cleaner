@@ -27,7 +27,7 @@ exactly how much space was freed.
 
 ## Requirements
 
-- Python 3.9 or newer
+- Python 3.11 or newer
 - Android [platform-tools](https://developer.android.com/tools/releases/platform-tools)
   (`adb`) on your computer
 - A USB cable, and USB debugging enabled on the phone

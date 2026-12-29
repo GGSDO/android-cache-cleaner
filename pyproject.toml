@@ -4,10 +4,10 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "android-cache-cleaner"
-version = "1.0.0"
+version = "1.0.1"
 description = "Trim every Android app cache in one go over USB debugging. Cache only: app data and accounts are never touched."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.11"
 license = { text = "MIT" }
 authors = [{ name = "GGSDO" }]
 keywords = ["android", "adb", "cache", "storage", "samsung"]

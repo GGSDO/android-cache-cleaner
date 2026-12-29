@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.1
+
+- CI now tests on Python 3.11 and 3.13. Python 3.9 is no longer
+  available on current GitHub-hosted runners, so the minimum
+  supported Python is now 3.11.
+
 ## 1.0.0
 
 - Trim all Android app caches in one go via `adb shell pm trim-caches`.

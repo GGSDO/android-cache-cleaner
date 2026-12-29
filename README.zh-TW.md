@@ -24,7 +24,7 @@ adb shell pm trim-caches 999G
 
 ## 需要準備
 
-- Python 3.9 以上
+- Python 3.11 以上
 - 電腦上有 Android
   [platform-tools](https://developer.android.com/tools/releases/platform-tools)
   （`adb`）
