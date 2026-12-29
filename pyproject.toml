@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "android-cache-cleaner"
+version = "1.0.0"
+description = "Trim every Android app cache in one go over USB debugging. Cache only: app data and accounts are never touched."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "GGSDO" }]
+keywords = ["android", "adb", "cache", "storage", "samsung"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Utilities",
+]
+
+[project.scripts]
+cachetrim = "cachetrim.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/GGSDO/android-cache-cleaner"
+
+[tool.setuptools.packages.find]
+where = ["src"]
